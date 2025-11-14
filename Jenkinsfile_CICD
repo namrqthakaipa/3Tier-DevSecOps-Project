@@ -16,7 +16,7 @@ pipeline {
             }
         }
         
-        stage('Frontend Compilation') {
+        stage('Frontend Co') {
             steps {
                 dir('client') {
                     sh 'find . -name "*.js" -exec node --check {} +'
